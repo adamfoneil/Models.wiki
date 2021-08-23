@@ -1,1 +1,3 @@
-Welcome to the Models wiki!
+- [ModelClassHelper](https://github.com/adamfoneil/Models/wiki/ModelClassHelper-Reference) is used for inspecting C# model classes to map them onto database tables.
+- [ReflectionHelper](https://github.com/adamfoneil/Models/wiki/ReflectionHelper-Reference) is mainly for internal use, but you might find it useful.
+- [SqlBuilder](https://github.com/adamfoneil/Models/wiki/SqlBuilder-Reference) is what I use in several other projects to generate SQL INSERT and UPDATE statements from C# model classes.
